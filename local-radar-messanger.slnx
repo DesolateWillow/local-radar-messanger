@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="local-radar-messanger/local-radar-messanger.vcxproj" />
+  <Project Path="local-radar-messanger/local-radar-messanger.vcxproj" Id="9e7131a6-f4ee-4262-8fb7-d2e5461fd53e" />
 </Solution>
