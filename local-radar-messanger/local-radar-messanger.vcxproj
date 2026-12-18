@@ -154,11 +154,15 @@
     <ClCompile Include="..\src\main.cpp" />
     <ClCompile Include="..\src\peer_manager.cpp" />
     <ClCompile Include="..\src\protocol.cpp" />
+    <ClCompile Include="..\src\tcp_client.cpp" />
+    <ClCompile Include="..\src\tcp_server.cpp" />
     <ClCompile Include="..\src\udp_socket.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\peer_manager.hpp" />
     <ClInclude Include="..\src\protocol.hpp" />
+    <ClInclude Include="..\src\tcp_client.hpp" />
+    <ClInclude Include="..\src\tcp_server.hpp" />
     <ClInclude Include="..\src\udp_socket.hpp" />
     <ClInclude Include="..\src\win_net.hpp" />
   </ItemGroup>
